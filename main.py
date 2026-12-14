@@ -1,7 +1,7 @@
 import os
 
 LINE = (
-    "At 6:40 my boss gave me today off in a dream, in writing, "
+    "At 6:40 a.m. my boss gave me today off in a dream, in writing, "
     "HR copied; waking felt like forgery."
 )
 
